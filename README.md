@@ -71,28 +71,7 @@ Customer-level RFM metrics are merged with transaction-level data using `Custome
 
 The Power BI dashboard is intended to make customer, segment, revenue, and inactivity patterns easier to explore. Add screenshots of your actual report to `reports/figures/` and describe the visuals that are present in your dashboard.
 
-## Repository Structure
 
-Keep your repository organized like this, adjusting file names to match your actual files:
-
-```text
-retail-rfm-customer-segmentation/
-Γö£ΓöÇΓöÇ README.md
-Γö£ΓöÇΓöÇ requirements.txt
-Γö£ΓöÇΓöÇ .gitignore
-Γö£ΓöÇΓöÇ python/
-Γöé   ΓööΓöÇΓöÇ retail_rfm_analysis.py       # or your actual .ipynb/.py filename
-Γö£ΓöÇΓöÇ sql/
-Γöé   ΓööΓöÇΓöÇ retail_rfm_analysis.sql      # your SQL Server queries
-Γö£ΓöÇΓöÇ powerbi/
-Γöé   ΓööΓöÇΓöÇ Retail_Customer_Dashboard.pbix
-ΓööΓöÇΓöÇ reports/
-    ΓööΓöÇΓöÇ figures/
-        Γö£ΓöÇΓöÇ dashboard_overview.png
-        ΓööΓöÇΓöÇ rfm_analysis.png
-```
-
-Only include screenshots if they exist. If your Python file, SQL script, or Power BI file has a different name, use that name in this structure.
 
 ## How to Run
 
